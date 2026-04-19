@@ -1,0 +1,21 @@
+.codex
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local datasets downloaded by example scripts
+dataset4/
+dataset5/
+
+# Training artifacts
+logs_train/
+model/
+runs/
+*.pt
+*.pth
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
